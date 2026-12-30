@@ -1,37 +1,45 @@
-# Hi, I'm Reda.
+# Hi, I'm Reda 👋
 
-I'm an Electrical Engineering student at TH Köln, Germany, with an interest in software development and Linux systems.
+I'm an Electrical Engineering student at TH Köln, Germany, focusing on software development, Linux systems and automation.
 
-I'm currently learning C and C++ and working on personal projects alongside my studies.
+Alongside my studies, I build personal projects to put what I'm learning into practice. I'm looking for a working student position (Werkstudent) in software development, Linux/IT or automation in the Cologne/Bonn area, starting January 2027, up to 20 hours a week.
 
-## Languages & Databases
+## Projects
 
-![C](https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-526578?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+### [Arch Linux Dotfiles](https://github.com/reda-benhamou/dotfiles)
 
-## Tools & Environment
+A customised Linux development environment focused on dynamic multi-monitor theming and automation.
 
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
-![Hyprland](https://img.shields.io/badge/Hyprland-008B9E?style=flat-square&logo=hyprland&logoColor=white)
-![Neovim](https://img.shields.io/badge/Neovim-39843C?style=flat-square&logo=neovim&logoColor=white)
-![Zsh](https://img.shields.io/badge/Zsh-555555?style=flat-square&logo=zsh&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Ghostty](https://img.shields.io/badge/Ghostty-355EC9?style=flat-square&logo=ghostty&logoColor=white)
-![Waybar](https://img.shields.io/badge/Waybar-404040?style=flat-square)
+- Wallpaper picker with image previews and independent colour palettes per monitor.
+- Dynamic Neovim theming in Lua and wallpaper-based Starship configuration generation in Python.
+- Live shell prompt colour updates using Hyprland's IPC socket and Zsh.
+- Git-versioned configuration, scripts, setup documentation and a [live demo](https://github.com/reda-benhamou/dotfiles#live-demo).
 
-## Currently working on
+**Technologies:** Arch Linux, Bash, Lua, Python, Zsh, Git
 
-- My personal Arch Linux configuration (dotfiles)
-- Improving my C and C++ programming skills
-- Building my software development portfolio
+### [Learning C](https://github.com/reda-benhamou/learning-c)
+
+A growing collection of C programming exercises, including practical electrical engineering examples.
+
+- C fundamentals, data types, type conversions and input validation.
+- Small programs compiled with GCC using C17 and compiler warnings enabled.
+- Documented learning progress and reproducible build instructions.
+
+**Technologies:** C, GCC, Git, Linux
+
+## Technical skills
+
+- **Programming:** C/C++ (currently developing my skills), Python fundamentals, Bash and Lua scripting.
+- **Databases:** SQL and PostgreSQL fundamentals.
+- **Linux and networking:** Arch Linux, Raspberry Pi OS, Linux CLI, SSH and TCP/IP fundamentals.
+- **Development tools:** Git, GitHub, GCC and Neovim.
 
 ## Education
 
 **TH Köln – University of Applied Sciences**  
 B.Eng. Electrical Engineering | 2024 – Present
+
+Relevant coursework: programming, databases and computer networks.
 
 ## Contact
 
